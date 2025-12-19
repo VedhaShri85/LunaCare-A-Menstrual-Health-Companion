@@ -1,0 +1,385 @@
+phase,symptom,problem,bmi_category,yoga,breathing,diet
+Menstrual Phase,cramps,heavy_cramps,Underweight,Cat-Cow | Child’s Pose,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,cramps,heavy_cramps,Normal,Child’s Pose | Cat-Cow,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,cramps,heavy_cramps,Overweight,Supta Baddha Konasana | Legs up the Wall,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,cramps,heavy_cramps,Obese,Supta Baddha Konasana | Cat-Cow,Alternate Nostril,Steamed vegetables
+Menstrual Phase,cramps,irregular,Underweight,Child’s Pose | Supta Baddha Konasana,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,cramps,irregular,Normal,Legs up the Wall | Cat-Cow,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,cramps,irregular,Overweight,Legs up the Wall | Child’s Pose,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,cramps,irregular,Obese,Supta Baddha Konasana | Legs up the Wall,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,cramps,pcos,Underweight,Supta Baddha Konasana | Cat-Cow,Alternate Nostril,Steamed vegetables
+Menstrual Phase,cramps,pcos,Normal,Child’s Pose | Legs up the Wall,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,cramps,pcos,Overweight,Legs up the Wall | Cat-Cow,Alternate Nostril,Steamed vegetables
+Menstrual Phase,cramps,pcos,Obese,Supta Baddha Konasana | Legs up the Wall,Alternate Nostril,Steamed vegetables
+Menstrual Phase,cramps,none,Underweight,Supta Baddha Konasana | Legs up the Wall,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,cramps,none,Normal,Child’s Pose | Supta Baddha Konasana,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,cramps,none,Overweight,Legs up the Wall | Supta Baddha Konasana,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,cramps,none,Obese,Supta Baddha Konasana | Child’s Pose,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,bloating,heavy_cramps,Underweight,Legs up the Wall | Supta Baddha Konasana,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,bloating,heavy_cramps,Normal,Supta Baddha Konasana | Cat-Cow,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,bloating,heavy_cramps,Overweight,Cat-Cow | Child’s Pose,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,bloating,heavy_cramps,Obese,Legs up the Wall | Cat-Cow,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,bloating,irregular,Underweight,Child’s Pose | Legs up the Wall,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,bloating,irregular,Normal,Legs up the Wall | Child’s Pose,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,bloating,irregular,Overweight,Cat-Cow | Child’s Pose,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,bloating,irregular,Obese,Supta Baddha Konasana | Child’s Pose,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,bloating,pcos,Underweight,Supta Baddha Konasana | Child’s Pose,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,bloating,pcos,Normal,Cat-Cow | Legs up the Wall,Alternate Nostril,Steamed vegetables
+Menstrual Phase,bloating,pcos,Overweight,Cat-Cow | Supta Baddha Konasana,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,bloating,pcos,Obese,Cat-Cow | Legs up the Wall,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,bloating,none,Underweight,Child’s Pose | Supta Baddha Konasana,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,bloating,none,Normal,Cat-Cow | Legs up the Wall,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,bloating,none,Overweight,Cat-Cow | Legs up the Wall,Alternate Nostril,Steamed vegetables
+Menstrual Phase,bloating,none,Obese,Cat-Cow | Supta Baddha Konasana,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,fatigue,heavy_cramps,Underweight,Supta Baddha Konasana | Legs up the Wall,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,fatigue,heavy_cramps,Normal,Cat-Cow | Supta Baddha Konasana,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,fatigue,heavy_cramps,Overweight,Cat-Cow | Legs up the Wall,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,fatigue,heavy_cramps,Obese,Cat-Cow | Child’s Pose,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,fatigue,irregular,Underweight,Cat-Cow | Supta Baddha Konasana,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,fatigue,irregular,Normal,Legs up the Wall | Cat-Cow,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,fatigue,irregular,Overweight,Supta Baddha Konasana | Child’s Pose,Alternate Nostril,Steamed vegetables
+Menstrual Phase,fatigue,irregular,Obese,Supta Baddha Konasana | Cat-Cow,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,fatigue,pcos,Underweight,Child’s Pose | Cat-Cow,Alternate Nostril,Steamed vegetables
+Menstrual Phase,fatigue,pcos,Normal,Child’s Pose | Supta Baddha Konasana,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,fatigue,pcos,Overweight,Legs up the Wall | Cat-Cow,Alternate Nostril,Steamed vegetables
+Menstrual Phase,fatigue,pcos,Obese,Cat-Cow | Child’s Pose,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,fatigue,none,Underweight,Child’s Pose | Cat-Cow,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,fatigue,none,Normal,Child’s Pose | Supta Baddha Konasana,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,fatigue,none,Overweight,Supta Baddha Konasana | Cat-Cow,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,fatigue,none,Obese,Child’s Pose | Legs up the Wall,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,mood_swings,heavy_cramps,Underweight,Child’s Pose | Supta Baddha Konasana,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,mood_swings,heavy_cramps,Normal,Cat-Cow | Child’s Pose,Alternate Nostril,Steamed vegetables
+Menstrual Phase,mood_swings,heavy_cramps,Overweight,Cat-Cow | Child’s Pose,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,mood_swings,heavy_cramps,Obese,Cat-Cow | Child’s Pose,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,mood_swings,irregular,Underweight,Legs up the Wall | Cat-Cow,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,mood_swings,irregular,Normal,Supta Baddha Konasana | Legs up the Wall,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,mood_swings,irregular,Overweight,Child’s Pose | Legs up the Wall,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,mood_swings,irregular,Obese,Legs up the Wall | Supta Baddha Konasana,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,mood_swings,pcos,Underweight,Cat-Cow | Child’s Pose,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,mood_swings,pcos,Normal,Cat-Cow | Child’s Pose,Alternate Nostril,Steamed vegetables
+Menstrual Phase,mood_swings,pcos,Overweight,Legs up the Wall | Cat-Cow,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,mood_swings,pcos,Obese,Legs up the Wall | Supta Baddha Konasana,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,mood_swings,none,Underweight,Supta Baddha Konasana | Child’s Pose,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,mood_swings,none,Normal,Legs up the Wall | Child’s Pose,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,mood_swings,none,Overweight,Legs up the Wall | Supta Baddha Konasana,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,mood_swings,none,Obese,Child’s Pose | Legs up the Wall,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,back_pain,heavy_cramps,Underweight,Supta Baddha Konasana | Legs up the Wall,Alternate Nostril,Steamed vegetables
+Menstrual Phase,back_pain,heavy_cramps,Normal,Cat-Cow | Child’s Pose,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,back_pain,heavy_cramps,Overweight,Child’s Pose | Legs up the Wall,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,back_pain,heavy_cramps,Obese,Cat-Cow | Child’s Pose,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,back_pain,irregular,Underweight,Child’s Pose | Cat-Cow,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,back_pain,irregular,Normal,Cat-Cow | Child’s Pose,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,back_pain,irregular,Overweight,Cat-Cow | Supta Baddha Konasana,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,back_pain,irregular,Obese,Supta Baddha Konasana | Legs up the Wall,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,back_pain,pcos,Underweight,Supta Baddha Konasana | Cat-Cow,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,back_pain,pcos,Normal,Child’s Pose | Supta Baddha Konasana,Alternate Nostril,Steamed vegetables
+Menstrual Phase,back_pain,pcos,Overweight,Child’s Pose | Cat-Cow,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,back_pain,pcos,Obese,Child’s Pose | Cat-Cow,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,back_pain,none,Underweight,Supta Baddha Konasana | Legs up the Wall,Alternate Nostril,Steamed vegetables
+Menstrual Phase,back_pain,none,Normal,Supta Baddha Konasana | Child’s Pose,Alternate Nostril,Steamed vegetables
+Menstrual Phase,back_pain,none,Overweight,Cat-Cow | Child’s Pose,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,back_pain,none,Obese,Legs up the Wall | Child’s Pose,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,headache,heavy_cramps,Underweight,Legs up the Wall | Supta Baddha Konasana,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,headache,heavy_cramps,Normal,Cat-Cow | Legs up the Wall,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,headache,heavy_cramps,Overweight,Legs up the Wall | Supta Baddha Konasana,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,headache,heavy_cramps,Obese,Legs up the Wall | Child’s Pose,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,headache,irregular,Underweight,Legs up the Wall | Cat-Cow,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,headache,irregular,Normal,Supta Baddha Konasana | Legs up the Wall,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,headache,irregular,Overweight,Child’s Pose | Supta Baddha Konasana,Alternate Nostril,Ginger tea with porridge
+Menstrual Phase,headache,irregular,Obese,Legs up the Wall | Cat-Cow,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,headache,pcos,Underweight,Child’s Pose | Cat-Cow,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,headache,pcos,Normal,Supta Baddha Konasana | Cat-Cow,Alternate Nostril,Warm ragi porridge
+Menstrual Phase,headache,pcos,Overweight,Legs up the Wall | Cat-Cow,Deep Belly Breathing,Ginger tea with porridge
+Menstrual Phase,headache,pcos,Obese,Child’s Pose | Legs up the Wall,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,headache,none,Underweight,Cat-Cow | Child’s Pose,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,headache,none,Normal,Legs up the Wall | Cat-Cow,Deep Belly Breathing,Warm ragi porridge
+Menstrual Phase,headache,none,Overweight,Cat-Cow | Supta Baddha Konasana,Deep Belly Breathing,Steamed vegetables
+Menstrual Phase,headache,none,Obese,Legs up the Wall | Supta Baddha Konasana,Alternate Nostril,Steamed vegetables
+Follicular Phase,cramps,heavy_cramps,Underweight,Bridge Pose | Triangle Pose,Kapalabhati,Green gram dosa
+Follicular Phase,cramps,heavy_cramps,Normal,Cobra Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,cramps,heavy_cramps,Overweight,Bridge Pose | Warrior Pose,Kapalabhati,Oats with fruits
+Follicular Phase,cramps,heavy_cramps,Obese,Bridge Pose | Triangle Pose,Box Breathing,Oats with fruits
+Follicular Phase,cramps,irregular,Underweight,Bridge Pose | Cobra Pose,Kapalabhati,Protein smoothie
+Follicular Phase,cramps,irregular,Normal,Cobra Pose | Warrior Pose,Kapalabhati,Green gram dosa
+Follicular Phase,cramps,irregular,Overweight,Cobra Pose | Triangle Pose,Kapalabhati,Green gram dosa
+Follicular Phase,cramps,irregular,Obese,Warrior Pose | Bridge Pose,Kapalabhati,Protein smoothie
+Follicular Phase,cramps,pcos,Underweight,Bridge Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,cramps,pcos,Normal,Bridge Pose | Cobra Pose,Kapalabhati,Protein smoothie
+Follicular Phase,cramps,pcos,Overweight,Cobra Pose | Warrior Pose,Box Breathing,Oats with fruits
+Follicular Phase,cramps,pcos,Obese,Bridge Pose | Cobra Pose,Kapalabhati,Protein smoothie
+Follicular Phase,cramps,none,Underweight,Bridge Pose | Cobra Pose,Box Breathing,Green gram dosa
+Follicular Phase,cramps,none,Normal,Cobra Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,cramps,none,Overweight,Cobra Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,cramps,none,Obese,Cobra Pose | Triangle Pose,Kapalabhati,Green gram dosa
+Follicular Phase,bloating,heavy_cramps,Underweight,Cobra Pose | Triangle Pose,Kapalabhati,Green gram dosa
+Follicular Phase,bloating,heavy_cramps,Normal,Cobra Pose | Triangle Pose,Kapalabhati,Oats with fruits
+Follicular Phase,bloating,heavy_cramps,Overweight,Bridge Pose | Cobra Pose,Kapalabhati,Oats with fruits
+Follicular Phase,bloating,heavy_cramps,Obese,Bridge Pose | Warrior Pose,Box Breathing,Green gram dosa
+Follicular Phase,bloating,irregular,Underweight,Triangle Pose | Bridge Pose,Box Breathing,Green gram dosa
+Follicular Phase,bloating,irregular,Normal,Cobra Pose | Triangle Pose,Box Breathing,Green gram dosa
+Follicular Phase,bloating,irregular,Overweight,Bridge Pose | Triangle Pose,Kapalabhati,Oats with fruits
+Follicular Phase,bloating,irregular,Obese,Bridge Pose | Warrior Pose,Box Breathing,Oats with fruits
+Follicular Phase,bloating,pcos,Underweight,Triangle Pose | Cobra Pose,Kapalabhati,Protein smoothie
+Follicular Phase,bloating,pcos,Normal,Warrior Pose | Triangle Pose,Box Breathing,Green gram dosa
+Follicular Phase,bloating,pcos,Overweight,Warrior Pose | Cobra Pose,Box Breathing,Green gram dosa
+Follicular Phase,bloating,pcos,Obese,Triangle Pose | Cobra Pose,Kapalabhati,Oats with fruits
+Follicular Phase,bloating,none,Underweight,Bridge Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,bloating,none,Normal,Triangle Pose | Bridge Pose,Box Breathing,Oats with fruits
+Follicular Phase,bloating,none,Overweight,Cobra Pose | Bridge Pose,Box Breathing,Green gram dosa
+Follicular Phase,bloating,none,Obese,Cobra Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,fatigue,heavy_cramps,Underweight,Bridge Pose | Triangle Pose,Box Breathing,Protein smoothie
+Follicular Phase,fatigue,heavy_cramps,Normal,Bridge Pose | Cobra Pose,Kapalabhati,Oats with fruits
+Follicular Phase,fatigue,heavy_cramps,Overweight,Bridge Pose | Triangle Pose,Kapalabhati,Oats with fruits
+Follicular Phase,fatigue,heavy_cramps,Obese,Triangle Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,fatigue,irregular,Underweight,Bridge Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,fatigue,irregular,Normal,Cobra Pose | Bridge Pose,Box Breathing,Oats with fruits
+Follicular Phase,fatigue,irregular,Overweight,Warrior Pose | Cobra Pose,Kapalabhati,Protein smoothie
+Follicular Phase,fatigue,irregular,Obese,Triangle Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,fatigue,pcos,Underweight,Bridge Pose | Warrior Pose,Kapalabhati,Oats with fruits
+Follicular Phase,fatigue,pcos,Normal,Cobra Pose | Warrior Pose,Kapalabhati,Oats with fruits
+Follicular Phase,fatigue,pcos,Overweight,Bridge Pose | Warrior Pose,Kapalabhati,Oats with fruits
+Follicular Phase,fatigue,pcos,Obese,Warrior Pose | Triangle Pose,Kapalabhati,Green gram dosa
+Follicular Phase,fatigue,none,Underweight,Cobra Pose | Bridge Pose,Kapalabhati,Green gram dosa
+Follicular Phase,fatigue,none,Normal,Warrior Pose | Bridge Pose,Kapalabhati,Protein smoothie
+Follicular Phase,fatigue,none,Overweight,Triangle Pose | Warrior Pose,Kapalabhati,Green gram dosa
+Follicular Phase,fatigue,none,Obese,Triangle Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,mood_swings,heavy_cramps,Underweight,Cobra Pose | Warrior Pose,Kapalabhati,Oats with fruits
+Follicular Phase,mood_swings,heavy_cramps,Normal,Cobra Pose | Warrior Pose,Kapalabhati,Green gram dosa
+Follicular Phase,mood_swings,heavy_cramps,Overweight,Cobra Pose | Triangle Pose,Kapalabhati,Oats with fruits
+Follicular Phase,mood_swings,heavy_cramps,Obese,Triangle Pose | Cobra Pose,Box Breathing,Protein smoothie
+Follicular Phase,mood_swings,irregular,Underweight,Bridge Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,mood_swings,irregular,Normal,Bridge Pose | Warrior Pose,Box Breathing,Oats with fruits
+Follicular Phase,mood_swings,irregular,Overweight,Warrior Pose | Bridge Pose,Box Breathing,Green gram dosa
+Follicular Phase,mood_swings,irregular,Obese,Warrior Pose | Bridge Pose,Box Breathing,Oats with fruits
+Follicular Phase,mood_swings,pcos,Underweight,Bridge Pose | Triangle Pose,Kapalabhati,Oats with fruits
+Follicular Phase,mood_swings,pcos,Normal,Triangle Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,mood_swings,pcos,Overweight,Bridge Pose | Cobra Pose,Box Breathing,Green gram dosa
+Follicular Phase,mood_swings,pcos,Obese,Bridge Pose | Cobra Pose,Kapalabhati,Protein smoothie
+Follicular Phase,mood_swings,none,Underweight,Bridge Pose | Triangle Pose,Kapalabhati,Oats with fruits
+Follicular Phase,mood_swings,none,Normal,Triangle Pose | Cobra Pose,Box Breathing,Oats with fruits
+Follicular Phase,mood_swings,none,Overweight,Triangle Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,mood_swings,none,Obese,Triangle Pose | Bridge Pose,Box Breathing,Green gram dosa
+Follicular Phase,back_pain,heavy_cramps,Underweight,Warrior Pose | Cobra Pose,Box Breathing,Oats with fruits
+Follicular Phase,back_pain,heavy_cramps,Normal,Warrior Pose | Bridge Pose,Box Breathing,Oats with fruits
+Follicular Phase,back_pain,heavy_cramps,Overweight,Warrior Pose | Bridge Pose,Kapalabhati,Oats with fruits
+Follicular Phase,back_pain,heavy_cramps,Obese,Cobra Pose | Triangle Pose,Box Breathing,Green gram dosa
+Follicular Phase,back_pain,irregular,Underweight,Triangle Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,back_pain,irregular,Normal,Warrior Pose | Bridge Pose,Box Breathing,Oats with fruits
+Follicular Phase,back_pain,irregular,Overweight,Bridge Pose | Warrior Pose,Box Breathing,Oats with fruits
+Follicular Phase,back_pain,irregular,Obese,Triangle Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,back_pain,pcos,Underweight,Warrior Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,back_pain,pcos,Normal,Bridge Pose | Triangle Pose,Box Breathing,Oats with fruits
+Follicular Phase,back_pain,pcos,Overweight,Cobra Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,back_pain,pcos,Obese,Triangle Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,back_pain,none,Underweight,Cobra Pose | Bridge Pose,Box Breathing,Protein smoothie
+Follicular Phase,back_pain,none,Normal,Triangle Pose | Warrior Pose,Box Breathing,Oats with fruits
+Follicular Phase,back_pain,none,Overweight,Cobra Pose | Triangle Pose,Kapalabhati,Oats with fruits
+Follicular Phase,back_pain,none,Obese,Cobra Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,headache,heavy_cramps,Underweight,Bridge Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,headache,heavy_cramps,Normal,Warrior Pose | Cobra Pose,Kapalabhati,Protein smoothie
+Follicular Phase,headache,heavy_cramps,Overweight,Bridge Pose | Cobra Pose,Box Breathing,Oats with fruits
+Follicular Phase,headache,heavy_cramps,Obese,Warrior Pose | Triangle Pose,Kapalabhati,Protein smoothie
+Follicular Phase,headache,irregular,Underweight,Cobra Pose | Bridge Pose,Kapalabhati,Oats with fruits
+Follicular Phase,headache,irregular,Normal,Triangle Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,headache,irregular,Overweight,Cobra Pose | Warrior Pose,Box Breathing,Protein smoothie
+Follicular Phase,headache,irregular,Obese,Warrior Pose | Bridge Pose,Kapalabhati,Oats with fruits
+Follicular Phase,headache,pcos,Underweight,Bridge Pose | Cobra Pose,Box Breathing,Protein smoothie
+Follicular Phase,headache,pcos,Normal,Cobra Pose | Triangle Pose,Box Breathing,Green gram dosa
+Follicular Phase,headache,pcos,Overweight,Bridge Pose | Warrior Pose,Kapalabhati,Green gram dosa
+Follicular Phase,headache,pcos,Obese,Cobra Pose | Bridge Pose,Kapalabhati,Oats with fruits
+Follicular Phase,headache,none,Underweight,Triangle Pose | Warrior Pose,Kapalabhati,Protein smoothie
+Follicular Phase,headache,none,Normal,Triangle Pose | Warrior Pose,Kapalabhati,Green gram dosa
+Follicular Phase,headache,none,Overweight,Triangle Pose | Cobra Pose,Box Breathing,Green gram dosa
+Follicular Phase,headache,none,Obese,Cobra Pose | Bridge Pose,Kapalabhati,Oats with fruits
+Ovulation Phase,cramps,heavy_cramps,Underweight,Bridge Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,cramps,heavy_cramps,Normal,Camel Pose | Bridge Pose,Sheetali,Quinoa salad
+Ovulation Phase,cramps,heavy_cramps,Overweight,Tree Pose | Camel Pose,Sheetali,Coconut water with salad
+Ovulation Phase,cramps,heavy_cramps,Obese,Fish Pose | Tree Pose,Sheetali,Coconut water with salad
+Ovulation Phase,cramps,irregular,Underweight,Tree Pose | Fish Pose,Sheetali,Coconut water with salad
+Ovulation Phase,cramps,irregular,Normal,Fish Pose | Bridge Pose,Sheetali,Quinoa salad
+Ovulation Phase,cramps,irregular,Overweight,Fish Pose | Bridge Pose,Bhramari,Coconut water with salad
+Ovulation Phase,cramps,irregular,Obese,Camel Pose | Bridge Pose,Sheetali,Quinoa salad
+Ovulation Phase,cramps,pcos,Underweight,Fish Pose | Bridge Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,cramps,pcos,Normal,Bridge Pose | Camel Pose,Bhramari,Coconut water with salad
+Ovulation Phase,cramps,pcos,Overweight,Camel Pose | Tree Pose,Sheetali,Coconut water with salad
+Ovulation Phase,cramps,pcos,Obese,Fish Pose | Tree Pose,Sheetali,Quinoa salad
+Ovulation Phase,cramps,none,Underweight,Tree Pose | Bridge Pose,Sheetali,Coconut water with salad
+Ovulation Phase,cramps,none,Normal,Bridge Pose | Fish Pose,Sheetali,Coconut water with salad
+Ovulation Phase,cramps,none,Overweight,Bridge Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,cramps,none,Obese,Tree Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,bloating,heavy_cramps,Underweight,Tree Pose | Fish Pose,Bhramari,Quinoa salad
+Ovulation Phase,bloating,heavy_cramps,Normal,Fish Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,bloating,heavy_cramps,Overweight,Fish Pose | Camel Pose,Bhramari,Coconut water with salad
+Ovulation Phase,bloating,heavy_cramps,Obese,Camel Pose | Bridge Pose,Bhramari,Coconut water with salad
+Ovulation Phase,bloating,irregular,Underweight,Bridge Pose | Camel Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,bloating,irregular,Normal,Camel Pose | Fish Pose,Bhramari,Coconut water with salad
+Ovulation Phase,bloating,irregular,Overweight,Camel Pose | Bridge Pose,Bhramari,Quinoa salad
+Ovulation Phase,bloating,irregular,Obese,Camel Pose | Bridge Pose,Bhramari,Coconut water with salad
+Ovulation Phase,bloating,pcos,Underweight,Tree Pose | Camel Pose,Bhramari,Coconut water with salad
+Ovulation Phase,bloating,pcos,Normal,Bridge Pose | Fish Pose,Bhramari,Coconut water with salad
+Ovulation Phase,bloating,pcos,Overweight,Tree Pose | Bridge Pose,Sheetali,Coconut water with salad
+Ovulation Phase,bloating,pcos,Obese,Tree Pose | Camel Pose,Bhramari,Quinoa salad
+Ovulation Phase,bloating,none,Underweight,Tree Pose | Camel Pose,Bhramari,Quinoa salad
+Ovulation Phase,bloating,none,Normal,Fish Pose | Bridge Pose,Sheetali,Coconut water with salad
+Ovulation Phase,bloating,none,Overweight,Fish Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,bloating,none,Obese,Fish Pose | Bridge Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,fatigue,heavy_cramps,Underweight,Tree Pose | Fish Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,fatigue,heavy_cramps,Normal,Fish Pose | Bridge Pose,Sheetali,Coconut water with salad
+Ovulation Phase,fatigue,heavy_cramps,Overweight,Bridge Pose | Camel Pose,Sheetali,Coconut water with salad
+Ovulation Phase,fatigue,heavy_cramps,Obese,Bridge Pose | Tree Pose,Bhramari,Coconut water with salad
+Ovulation Phase,fatigue,irregular,Underweight,Bridge Pose | Tree Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,fatigue,irregular,Normal,Camel Pose | Fish Pose,Sheetali,Coconut water with salad
+Ovulation Phase,fatigue,irregular,Overweight,Tree Pose | Fish Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,fatigue,irregular,Obese,Fish Pose | Bridge Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,fatigue,pcos,Underweight,Fish Pose | Tree Pose,Sheetali,Quinoa salad
+Ovulation Phase,fatigue,pcos,Normal,Bridge Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,fatigue,pcos,Overweight,Bridge Pose | Fish Pose,Sheetali,Coconut water with salad
+Ovulation Phase,fatigue,pcos,Obese,Tree Pose | Camel Pose,Bhramari,Coconut water with salad
+Ovulation Phase,fatigue,none,Underweight,Tree Pose | Fish Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,fatigue,none,Normal,Bridge Pose | Tree Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,fatigue,none,Overweight,Fish Pose | Bridge Pose,Sheetali,Quinoa salad
+Ovulation Phase,fatigue,none,Obese,Camel Pose | Bridge Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,mood_swings,heavy_cramps,Underweight,Fish Pose | Tree Pose,Bhramari,Coconut water with salad
+Ovulation Phase,mood_swings,heavy_cramps,Normal,Fish Pose | Bridge Pose,Bhramari,Quinoa salad
+Ovulation Phase,mood_swings,heavy_cramps,Overweight,Bridge Pose | Fish Pose,Sheetali,Coconut water with salad
+Ovulation Phase,mood_swings,heavy_cramps,Obese,Tree Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,mood_swings,irregular,Underweight,Camel Pose | Bridge Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,mood_swings,irregular,Normal,Tree Pose | Fish Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,mood_swings,irregular,Overweight,Bridge Pose | Fish Pose,Bhramari,Coconut water with salad
+Ovulation Phase,mood_swings,irregular,Obese,Camel Pose | Fish Pose,Sheetali,Quinoa salad
+Ovulation Phase,mood_swings,pcos,Underweight,Bridge Pose | Tree Pose,Sheetali,Quinoa salad
+Ovulation Phase,mood_swings,pcos,Normal,Fish Pose | Bridge Pose,Bhramari,Quinoa salad
+Ovulation Phase,mood_swings,pcos,Overweight,Fish Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,mood_swings,pcos,Obese,Tree Pose | Fish Pose,Sheetali,Quinoa salad
+Ovulation Phase,mood_swings,none,Underweight,Fish Pose | Tree Pose,Bhramari,Quinoa salad
+Ovulation Phase,mood_swings,none,Normal,Camel Pose | Fish Pose,Bhramari,Quinoa salad
+Ovulation Phase,mood_swings,none,Overweight,Bridge Pose | Camel Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,mood_swings,none,Obese,Camel Pose | Tree Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,back_pain,heavy_cramps,Underweight,Bridge Pose | Tree Pose,Bhramari,Quinoa salad
+Ovulation Phase,back_pain,heavy_cramps,Normal,Camel Pose | Bridge Pose,Sheetali,Quinoa salad
+Ovulation Phase,back_pain,heavy_cramps,Overweight,Fish Pose | Bridge Pose,Bhramari,Coconut water with salad
+Ovulation Phase,back_pain,heavy_cramps,Obese,Camel Pose | Tree Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,back_pain,irregular,Underweight,Bridge Pose | Tree Pose,Sheetali,Quinoa salad
+Ovulation Phase,back_pain,irregular,Normal,Fish Pose | Bridge Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,back_pain,irregular,Overweight,Bridge Pose | Fish Pose,Bhramari,Coconut water with salad
+Ovulation Phase,back_pain,irregular,Obese,Tree Pose | Fish Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,back_pain,pcos,Underweight,Camel Pose | Tree Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,back_pain,pcos,Normal,Tree Pose | Bridge Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,back_pain,pcos,Overweight,Camel Pose | Bridge Pose,Bhramari,Coconut water with salad
+Ovulation Phase,back_pain,pcos,Obese,Fish Pose | Camel Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,back_pain,none,Underweight,Tree Pose | Bridge Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,back_pain,none,Normal,Camel Pose | Bridge Pose,Bhramari,Quinoa salad
+Ovulation Phase,back_pain,none,Overweight,Bridge Pose | Tree Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,back_pain,none,Obese,Camel Pose | Bridge Pose,Sheetali,Quinoa salad
+Ovulation Phase,headache,heavy_cramps,Underweight,Camel Pose | Fish Pose,Sheetali,Coconut water with salad
+Ovulation Phase,headache,heavy_cramps,Normal,Camel Pose | Bridge Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,headache,heavy_cramps,Overweight,Bridge Pose | Camel Pose,Sheetali,Quinoa salad
+Ovulation Phase,headache,heavy_cramps,Obese,Bridge Pose | Tree Pose,Bhramari,Quinoa salad
+Ovulation Phase,headache,irregular,Underweight,Fish Pose | Bridge Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,headache,irregular,Normal,Bridge Pose | Fish Pose,Sheetali,Quinoa salad
+Ovulation Phase,headache,irregular,Overweight,Fish Pose | Camel Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,headache,irregular,Obese,Camel Pose | Fish Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,headache,pcos,Underweight,Camel Pose | Fish Pose,Bhramari,Coconut water with salad
+Ovulation Phase,headache,pcos,Normal,Camel Pose | Bridge Pose,Bhramari,Quinoa salad
+Ovulation Phase,headache,pcos,Overweight,Fish Pose | Camel Pose,Bhramari,Fruit bowl with nuts
+Ovulation Phase,headache,pcos,Obese,Camel Pose | Tree Pose,Sheetali,Quinoa salad
+Ovulation Phase,headache,none,Underweight,Fish Pose | Bridge Pose,Bhramari,Coconut water with salad
+Ovulation Phase,headache,none,Normal,Tree Pose | Bridge Pose,Sheetali,Coconut water with salad
+Ovulation Phase,headache,none,Overweight,Fish Pose | Tree Pose,Sheetali,Fruit bowl with nuts
+Ovulation Phase,headache,none,Obese,Fish Pose | Tree Pose,Bhramari,Fruit bowl with nuts
+Luteal Phase,cramps,heavy_cramps,Underweight,Supine Twist | Legs up the Wall,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,cramps,heavy_cramps,Normal,Supine Twist | Cat-Cow,4-7-8 Breathing,Light soup with bread
+Luteal Phase,cramps,heavy_cramps,Overweight,Supine Twist | Cat-Cow,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,cramps,heavy_cramps,Obese,Legs up the Wall | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,cramps,irregular,Underweight,Seated Forward Bend | Supine Twist,4-7-8 Breathing,Light soup with bread
+Luteal Phase,cramps,irregular,Normal,Supine Twist | Legs up the Wall,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,cramps,irregular,Overweight,Legs up the Wall | Supine Twist,Anulom Vilom,Vegetable khichdi
+Luteal Phase,cramps,irregular,Obese,Seated Forward Bend | Supine Twist,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,cramps,pcos,Underweight,Seated Forward Bend | Legs up the Wall,Anulom Vilom,Light soup with bread
+Luteal Phase,cramps,pcos,Normal,Cat-Cow | Supine Twist,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,cramps,pcos,Overweight,Cat-Cow | Legs up the Wall,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,cramps,pcos,Obese,Legs up the Wall | Supine Twist,4-7-8 Breathing,Light soup with bread
+Luteal Phase,cramps,none,Underweight,Cat-Cow | Legs up the Wall,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,cramps,none,Normal,Cat-Cow | Supine Twist,Anulom Vilom,Vegetable khichdi
+Luteal Phase,cramps,none,Overweight,Legs up the Wall | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,cramps,none,Obese,Cat-Cow | Supine Twist,Anulom Vilom,Vegetable khichdi
+Luteal Phase,bloating,heavy_cramps,Underweight,Seated Forward Bend | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,bloating,heavy_cramps,Normal,Supine Twist | Cat-Cow,Anulom Vilom,Vegetable khichdi
+Luteal Phase,bloating,heavy_cramps,Overweight,Legs up the Wall | Supine Twist,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,bloating,heavy_cramps,Obese,Cat-Cow | Supine Twist,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,bloating,irregular,Underweight,Seated Forward Bend | Cat-Cow,4-7-8 Breathing,Light soup with bread
+Luteal Phase,bloating,irregular,Normal,Cat-Cow | Legs up the Wall,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,bloating,irregular,Overweight,Supine Twist | Legs up the Wall,4-7-8 Breathing,Light soup with bread
+Luteal Phase,bloating,irregular,Obese,Legs up the Wall | Cat-Cow,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,bloating,pcos,Underweight,Legs up the Wall | Seated Forward Bend,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,bloating,pcos,Normal,Seated Forward Bend | Supine Twist,4-7-8 Breathing,Light soup with bread
+Luteal Phase,bloating,pcos,Overweight,Seated Forward Bend | Supine Twist,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,bloating,pcos,Obese,Seated Forward Bend | Legs up the Wall,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,bloating,none,Underweight,Cat-Cow | Seated Forward Bend,4-7-8 Breathing,Light soup with bread
+Luteal Phase,bloating,none,Normal,Seated Forward Bend | Legs up the Wall,4-7-8 Breathing,Light soup with bread
+Luteal Phase,bloating,none,Overweight,Seated Forward Bend | Supine Twist,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,bloating,none,Obese,Supine Twist | Seated Forward Bend,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,fatigue,heavy_cramps,Underweight,Seated Forward Bend | Legs up the Wall,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,fatigue,heavy_cramps,Normal,Supine Twist | Legs up the Wall,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,fatigue,heavy_cramps,Overweight,Cat-Cow | Legs up the Wall,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,fatigue,heavy_cramps,Obese,Cat-Cow | Legs up the Wall,4-7-8 Breathing,Light soup with bread
+Luteal Phase,fatigue,irregular,Underweight,Cat-Cow | Supine Twist,4-7-8 Breathing,Light soup with bread
+Luteal Phase,fatigue,irregular,Normal,Legs up the Wall | Cat-Cow,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,fatigue,irregular,Overweight,Supine Twist | Seated Forward Bend,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,fatigue,irregular,Obese,Supine Twist | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,fatigue,pcos,Underweight,Legs up the Wall | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,fatigue,pcos,Normal,Supine Twist | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,fatigue,pcos,Overweight,Legs up the Wall | Supine Twist,4-7-8 Breathing,Light soup with bread
+Luteal Phase,fatigue,pcos,Obese,Legs up the Wall | Cat-Cow,4-7-8 Breathing,Light soup with bread
+Luteal Phase,fatigue,none,Underweight,Supine Twist | Cat-Cow,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,fatigue,none,Normal,Supine Twist | Seated Forward Bend,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,fatigue,none,Overweight,Supine Twist | Legs up the Wall,4-7-8 Breathing,Light soup with bread
+Luteal Phase,fatigue,none,Obese,Supine Twist | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,mood_swings,heavy_cramps,Underweight,Supine Twist | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,mood_swings,heavy_cramps,Normal,Cat-Cow | Seated Forward Bend,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,mood_swings,heavy_cramps,Overweight,Seated Forward Bend | Supine Twist,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,mood_swings,heavy_cramps,Obese,Cat-Cow | Seated Forward Bend,Anulom Vilom,Vegetable khichdi
+Luteal Phase,mood_swings,irregular,Underweight,Supine Twist | Legs up the Wall,Anulom Vilom,Light soup with bread
+Luteal Phase,mood_swings,irregular,Normal,Seated Forward Bend | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,mood_swings,irregular,Overweight,Cat-Cow | Supine Twist,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,mood_swings,irregular,Obese,Cat-Cow | Supine Twist,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,mood_swings,pcos,Underweight,Supine Twist | Seated Forward Bend,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,mood_swings,pcos,Normal,Seated Forward Bend | Cat-Cow,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,mood_swings,pcos,Overweight,Legs up the Wall | Seated Forward Bend,Anulom Vilom,Vegetable khichdi
+Luteal Phase,mood_swings,pcos,Obese,Legs up the Wall | Cat-Cow,Anulom Vilom,Light soup with bread
+Luteal Phase,mood_swings,none,Underweight,Seated Forward Bend | Supine Twist,4-7-8 Breathing,Light soup with bread
+Luteal Phase,mood_swings,none,Normal,Seated Forward Bend | Cat-Cow,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,mood_swings,none,Overweight,Cat-Cow | Seated Forward Bend,Anulom Vilom,Light soup with bread
+Luteal Phase,mood_swings,none,Obese,Cat-Cow | Legs up the Wall,Anulom Vilom,Light soup with bread
+Luteal Phase,back_pain,heavy_cramps,Underweight,Seated Forward Bend | Cat-Cow,4-7-8 Breathing,Light soup with bread
+Luteal Phase,back_pain,heavy_cramps,Normal,Seated Forward Bend | Supine Twist,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,back_pain,heavy_cramps,Overweight,Cat-Cow | Seated Forward Bend,4-7-8 Breathing,Light soup with bread
+Luteal Phase,back_pain,heavy_cramps,Obese,Seated Forward Bend | Supine Twist,Anulom Vilom,Vegetable khichdi
+Luteal Phase,back_pain,irregular,Underweight,Legs up the Wall | Cat-Cow,4-7-8 Breathing,Light soup with bread
+Luteal Phase,back_pain,irregular,Normal,Cat-Cow | Legs up the Wall,4-7-8 Breathing,Light soup with bread
+Luteal Phase,back_pain,irregular,Overweight,Supine Twist | Cat-Cow,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,back_pain,irregular,Obese,Supine Twist | Cat-Cow,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,back_pain,pcos,Underweight,Supine Twist | Cat-Cow,Anulom Vilom,Light soup with bread
+Luteal Phase,back_pain,pcos,Normal,Supine Twist | Seated Forward Bend,Anulom Vilom,Vegetable khichdi
+Luteal Phase,back_pain,pcos,Overweight,Legs up the Wall | Seated Forward Bend,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,back_pain,pcos,Obese,Legs up the Wall | Seated Forward Bend,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,back_pain,none,Underweight,Supine Twist | Seated Forward Bend,4-7-8 Breathing,Light soup with bread
+Luteal Phase,back_pain,none,Normal,Supine Twist | Legs up the Wall,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,back_pain,none,Overweight,Cat-Cow | Supine Twist,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,back_pain,none,Obese,Supine Twist | Cat-Cow,4-7-8 Breathing,Light soup with bread
+Luteal Phase,headache,heavy_cramps,Underweight,Cat-Cow | Legs up the Wall,4-7-8 Breathing,Light soup with bread
+Luteal Phase,headache,heavy_cramps,Normal,Cat-Cow | Supine Twist,4-7-8 Breathing,Steamed idli + sambar
+Luteal Phase,headache,heavy_cramps,Overweight,Seated Forward Bend | Cat-Cow,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,headache,heavy_cramps,Obese,Legs up the Wall | Cat-Cow,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,headache,irregular,Underweight,Legs up the Wall | Supine Twist,Anulom Vilom,Vegetable khichdi
+Luteal Phase,headache,irregular,Normal,Seated Forward Bend | Legs up the Wall,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,headache,irregular,Overweight,Cat-Cow | Legs up the Wall,Anulom Vilom,Light soup with bread
+Luteal Phase,headache,irregular,Obese,Legs up the Wall | Supine Twist,Anulom Vilom,Vegetable khichdi
+Luteal Phase,headache,pcos,Underweight,Supine Twist | Legs up the Wall,Anulom Vilom,Vegetable khichdi
+Luteal Phase,headache,pcos,Normal,Cat-Cow | Seated Forward Bend,Anulom Vilom,Light soup with bread
+Luteal Phase,headache,pcos,Overweight,Cat-Cow | Supine Twist,4-7-8 Breathing,Vegetable khichdi
+Luteal Phase,headache,pcos,Obese,Seated Forward Bend | Cat-Cow,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,headache,none,Underweight,Seated Forward Bend | Cat-Cow,4-7-8 Breathing,Light soup with bread
+Luteal Phase,headache,none,Normal,Seated Forward Bend | Legs up the Wall,Anulom Vilom,Light soup with bread
+Luteal Phase,headache,none,Overweight,Cat-Cow | Seated Forward Bend,Anulom Vilom,Steamed idli + sambar
+Luteal Phase,headache,none,Obese,Cat-Cow | Seated Forward Bend,Anulom Vilom,Light soup with bread

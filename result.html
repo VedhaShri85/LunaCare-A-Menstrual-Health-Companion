@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your LunaCare Recommendations</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image: url('{{ url_for("static", filename="bg_input.png") }}');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .chat-container {
+            background: rgba(255, 255, 255, 0.96);
+            width: 720px;
+            border-radius: 18px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+            padding: 35px 40px;
+        }
+
+        .chat-header {
+            text-align: center;
+            font-size: 26px;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+
+        .message {
+            margin-bottom: 20px;
+        }
+
+        .bubble {
+            background: #f5f7fa;
+            padding: 18px 20px;
+            border-radius: 14px;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .highlight {
+            color: #e67e22;
+            font-weight: bold;
+        }
+
+        .yoga-link {
+            color: #ff6b81;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px dashed #ff6b81;
+            margin-right: 6px;
+        }
+
+        .yoga-link:hover {
+            color: #e67e22;
+            border-bottom: 1px solid #e67e22;
+        }
+
+        .separator {
+            font-weight: bold;
+            margin-right: 6px;
+        }
+
+        em {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: #3498db;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        🌙 Hello {{ session['username'].title() }}, here’s your LunaCare update
+    </div>
+
+    <div class="message">
+        <div class="bubble">
+            Your BMI is <span class="highlight">{{ res.bmi }}</span>,
+            which falls under <span class="highlight">{{ res.bmi_category }}</span>.
+            Keep taking care of yourself 🌿
+        </div>
+    </div>
+
+    <div class="message">
+        <div class="bubble">
+            You are currently on <span class="highlight">Day {{ res.day }}</span>
+            of your <span class="highlight">{{ res.phase }}</span> phase.
+        </div>
+    </div>
+
+    <div class="message">
+        <div class="bubble">
+            You mentioned facing: <span class="highlight">{{ res.problem.title() }}</span>
+        </div>
+    </div>
+
+    {# -------- COUNTS BASED ON PHASE -------- #}
+    {% if res.phase.lower() == "menstrual" %}
+        {% set yoga_count = "Hold each pose for 1–2 minutes · 2 gentle rounds" %}
+        {% set breath_count = "8–10 slow rounds" %}
+    {% elif res.phase.lower() == "follicular" %}
+        {% set yoga_count = "5–8 breaths per pose · 2–3 rounds" %}
+        {% set breath_count = "12–15 rounds · 2 sets" %}
+    {% elif res.phase.lower() == "ovulatory" %}
+        {% set yoga_count = "8–10 breaths per pose · 3 rounds" %}
+        {% set breath_count = "10 steady rounds" %}
+    {% else %}
+        {% set yoga_count = "Hold 1–2 minutes · 2–3 rounds" %}
+        {% set breath_count = "10–15 rounds" %}
+    {% endif %}
+
+    <div class="message">
+        <div class="bubble">
+            <strong>🧘 Yoga Poses:</strong><br><br>
+
+            {% set poses = res.yoga.replace(',', '|').split('|') %}
+            {% for pose in poses %}
+                {% if pose.strip() %}
+                    <a href="https://www.google.com/search?tbm=isch&q={{ pose.strip() }}+yoga+pose"
+                       target="_blank"
+                       class="yoga-link">
+                        {{ pose.strip() }} ↗
+                    </a>
+                    {% if not loop.last %}<span class="separator">|</span>{% endif %}
+                {% endif %}
+            {% endfor %}
+
+            <br><br>
+            <em>{{ yoga_count }}</em>
+        </div>
+    </div>
+
+    <div class="message">
+        <div class="bubble">
+            <strong>🌬️ Breathing Exercise:</strong><br><br>
+
+            {% set breaths = res.breathing.replace(',', '|').split('|') %}
+            {% for breath in breaths %}
+                {% if breath.strip() %}
+                    <a href="https://www.google.com/search?tbm=isch&q={{ breath.strip() }}+breathing+exercise"
+                       target="_blank"
+                       class="yoga-link">
+                        {{ breath.strip() }} ↗
+                    </a>
+                    {% if not loop.last %}<span class="separator">|</span>{% endif %}
+                {% endif %}
+            {% endfor %}
+
+            <br><br>
+            <em>{{ breath_count }}</em>
+        </div>
+    </div>
+
+    <div class="message">
+        <div class="bubble">
+            <strong>🍽️ Diet Suggestion:</strong><br>
+            {{ res.diet }}
+        </div>
+    </div>
+
+    <div class="message">
+        <div class="bubble">
+            {% if res.next_period_date %}
+                Your next period is expected around
+                <span class="highlight">{{ res.next_period_date }}</span>.
+                (This is an estimate and may vary.)
+            {% else %}
+                Your cycle seems irregular right now — and that’s completely okay 🤍<br><br>
+                Following these exercises consistently for
+                <span class="highlight">1–2 months</span>
+                may help your cycle become more regular.
+                Once stabilized, predictions will be more accurate 🌙
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="footer">
+        <a href="{{ url_for('recommendations') }}">Back</a> |
+        <a href="{{ url_for('logout') }}">Logout</a>
+    </div>
+
+</div>
+
+</body>
+</html>

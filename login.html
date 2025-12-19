@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+        body {
+            background-image: url('{{ url_for("static", filename="bg_register_login.png") }}');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form-container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 350px;
+        }
+
+        /* --- NEW STYLES ADDED --- */
+        h1 {
+            font-size: 32px; /* Make LunaCare the biggest text */
+            color: #ff4081; /* Use your main brand color */
+            margin-top: 5px; /* Add a little space at the top */
+            margin-bottom: 5px; /* Space between name and slogan */
+        }
+        
+        .slogan {
+            font-size: 14px;
+            color: #555; /* Softer color for the slogan */
+            margin-top: 0;
+            margin-bottom: 25px; /* Space before the 'Login' title */
+        }
+        /* --- END NEW STYLES --- */
+
+        h2 {
+            margin-top: 0; /* MODIFIED: Removed top margin to fit under slogan */
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box; /* ADDED: To prevent width issues */
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #ff4081;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #e73370;
+        }
+
+        p {
+            margin-top: 15px;
+        }
+
+        a {
+            color: #ff4081;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>LunaCare</h1>
+        <p class="slogan">Your Menstrual AI Companion</p>
+        <h2>Login</h2>
+        {% if error %}
+        <p style="color:red;">{{ error }}</p>
+        {% endif %}
+        <form method="POST">
+            <input type="text" name="username" placeholder="Enter Username" required><br>
+            <input type="password" name="password" placeholder="Enter Password" required><br>
+            <input type="submit" value="Login">
+        </form>
+        <p>Don't have an account? <a href="{{ url_for('register') }}">Register</a></p>
+    </div>
+</body>
+</html>

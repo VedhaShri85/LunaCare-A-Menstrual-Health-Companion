@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Personalized Recommendations</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: url('/static/result_bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .chat-container {
+            background: rgba(255, 255, 255, 0.95);
+            width: 500px;
+            border-radius: 20px;
+            box-shadow: 0px 15px 40px rgba(0,0,0,0.35);
+            padding: 25px;
+        }
+        .chat-header {
+            text-align: center;
+            font-size: 26px;
+            color: #ff6f91;
+            margin-bottom: 20px;
+        }
+        .message {
+            display: flex;
+            margin: 12px 0;
+        }
+        .bot {
+            justify-content: flex-start;
+        }
+        .user {
+            justify-content: flex-end;
+        }
+        .bubble {
+            max-width: 80%;
+            padding: 15px 18px;
+            border-radius: 20px;
+            line-height: 1.5;
+        }
+        .bot .bubble {
+            background-color: #f0f8ff;
+            color: #333;
+            border-top-left-radius: 0;
+        }
+        .user .bubble {
+            background-color: #ff6f91;
+            color: white;
+            border-top-right-radius: 0;
+        }
+        .footer-links {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .footer-links a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #ff6f91;
+            font-weight: bold;
+        }
+        .footer-links a:hover {
+            color: #ff3f6c;
+        }
+    </style>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">🌸 Hello {{ session['username'] }}!</div>
+
+        <!-- User greeting -->
+        <div class="message user">
+            <div class="bubble">Hi there! 😊</div>
+        </div>
+
+        <!-- Bot response: BMI and phase -->
+        <div class="message bot">
+            <div class="bubble">
+                I’ve checked your details. Your BMI is <strong>{{ res.bmi }}</strong>, which falls under <strong>{{ res.bmi_category }}</strong> category.<br><br>
+                Today you are in <strong>{{ res.phase }}</strong>, Day <strong>{{ res.day }}</strong> of your cycle.
+            </div>
+        </div>
+
+        <!-- Problem guidance -->
+        <div class="message bot">
+            <div class="bubble">
+                I see your current problem is: <strong>{{ res.problem.title() }}</strong>.<br>
+                {% if res.problem == "none" %}
+                    Great! You don’t have any specific problem, so you can focus on maintaining your health and feeling awesome! 🌸
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Yoga recommendation -->
+        <div class="message bot">
+            <div class="bubble">
+                Here’s a yoga suggestion for you today: <strong>{{ res.yoga }}</strong> 🧘‍♀️<br>
+                Try to follow it gently and enjoy the stretches.
+            </div>
+        </div>
+
+        <!-- Breathing recommendation -->
+        <div class="message bot">
+            <div class="bubble">
+                Breathing exercise recommendation: <strong>{{ res.breathing }}</strong> 🌬️<br>
+                It helps in reducing stress and improving your flow.
+            </div>
+        </div>
+
+        <!-- Diet recommendation -->
+        <div class="message bot">
+            <div class="bubble">
+                For diet, you can have: <strong>{{ res.diet }}</strong> 🍽️<br>
+                Eat well and stay hydrated!
+            </div>
+        </div>
+
+        <!-- Next period -->
+        {% if res.next_period_date %}
+        <div class="message bot">
+            <div class="bubble">
+                Your next period is expected on <strong>{{ res.next_period_date }}</strong> 📅.<br>
+                (Note: This is an estimate and may vary.)
+            </div>
+        </div>
+        {% else %}
+        <div class="message bot">
+            <div class="bubble">
+                Your cycle looks a bit irregular right now, so I can’t predict your next period yet. That’s completely okay 🤍
+Follow the suggested exercises and lifestyle tips for 1–2 months — as your cycle becomes regular, we’ll be able to calculate it more accurately.
+Take it easy and be kind to your body 🌙
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Footer links -->
+        <div class="footer-links">
+            <a href="{{ url_for('recommendations') }}">🔄 Back</a> | 
+            <a href="{{ url_for('logout') }}">🚪 Logout</a>
+        </div>
+    </div>
+</body>
+</html>

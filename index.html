@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head><title>Cycle Input</title></head>
+<body>
+  <h2>Enter Your Details</h2>
+
+  <form method="POST" action="/recommendations">
+    <label>Last Period Date:</label>
+    <input type="date" name="last_period_date" required><br><br>
+
+    <label>Height (cm):</label>
+    <input type="number" step="0.1" name="height" required><br><br>
+
+    <label>Weight (kg):</label>
+    <input type="number" step="0.1" name="weight" required><br><br>
+
+    <label>Symptom:</label>
+    <select name="symptom" required>
+      <option value="cramps">Cramps</option>
+      <option value="fatigue">Fatigue</option>
+      <option value="bloating">Bloating</option>
+      <option value="mood_swings">Mood Swings</option>
+      <option value="back_pain">Back Pain</option>
+    </select><br><br>
+
+    <label>Problem:</label>
+    <select name="problem" required>
+      <option value="pcod">PCOD</option>
+      <option value="irregular_periods">Irregular Periods</option>
+      <option value="heavy_cramps">Heavy Cramps</option>
+      <option value="none">None</option>
+    </select><br><br>
+
+    <button type="submit">Get Recommendation</button>
+  </form>
+
+  <p><a href="/logout">Logout</a></p>
+</body>
+</html>

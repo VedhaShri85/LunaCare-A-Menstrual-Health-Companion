@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to LunaCare</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center; 
+
+            /* Ensure you saved the NEW light image as this name! */
+            background-image: url('{{ url_for("static", filename="bg_landing.png") }}'); 
+            background-size: cover; 
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .intro-box {
+            /* --- VISIBILITY FIX 1: REMOVE DARK BOX --- */
+            background: transparent; /* Make the HTML box invisible so the image's box shows */
+            box-shadow: none; 
+
+            max-width: 750px; 
+            width: 90%; 
+            height: 85vh; 
+            max-height: 800px;
+            
+            position: absolute; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+
+            padding: 40px 60px; 
+            display: flex; 
+            flex-direction: column;
+            align-items: center; 
+            justify-content: center; 
+            box-sizing: border-box; 
+        }
+
+        .intro-box h1 {
+            font-size: 3.5em; 
+            /* --- VISIBILITY FIX 2: DARKER PINK --- */
+            color: #D81B60; /* Deep Rose/Pink for high contrast on light background */
+            margin-bottom: 5px;
+            line-height: 1.1;
+            font-weight: bold;
+            text-shadow: none; /* Remove shadow for cleaner look on light bg */
+        }
+
+        .intro-box .slogan {
+            font-size: 1.2em; 
+            /* --- VISIBILITY FIX 3: DARK GREY --- */
+            color: #555555; /* Dark Grey */
+            margin-top: 0;
+            margin-bottom: 30px; 
+            font-weight: 600;
+        }
+
+        .intro-box p {
+            font-size: 1.05em; 
+            /* --- VISIBILITY FIX 4: DARK TEXT --- */
+            color: #333333; /* Near Black for best readability */
+            margin: 15px 0; 
+            line-height: 1.7;
+            text-align: center; 
+        }
+
+        .intro-box a.start-journey-button { 
+            display: inline-block;
+            padding: 15px 35px; 
+            background-color: #ff8c42; 
+            color: white; 
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em; 
+            border-radius: 10px;
+            transition: background 0.3s ease;
+            margin-top: 40px; 
+            box-shadow: 0 4px 15px rgba(255, 140, 66, 0.4); /* Add soft shadow to button */
+        }
+
+        .intro-box a.start-journey-button:hover {
+            background-color: #e7732a; 
+        }
+    </style>
+</head>
+<body>
+    <div class="intro-box">
+        
+        <h1>LunaCare</h1>
+        <p class="slogan">Your Menstrual AI Companion</p>
+
+        <p>LunaCare is your personalized menstrual wellness companion, designed to bring comfort, balance, and awareness to every phase of your cycle. 🌕✨</p>
+        <p>Our mission is to help women understand their bodies better by blending AI insights with holistic care — offering daily yoga, breathing routines, and diet tips based on your unique cycle phase and symptoms.</p>
+        <p>Beyond just tracking, LunaCare focuses on healing and prevention — easing cramps, managing PCOD, balancing hormones, and supporting emotional wellbeing through mindful lifestyle guidance.</p>
+        <p>Whether you face irregular periods, heavy cramps, or mood swings, LunaCare provides gentle, science-backed solutions that work with your body — not against it.</p>
+        <p>Because your cycle isn’t just a number — it’s a rhythm. And LunaCare helps you live in tune with it.</p>
+        
+        <a href="{{ url_for('register') }}" class="start-journey-button">Let's Start Your Journey</a>
+    </div>
+</body>
+</html>
